@@ -1,0 +1,5 @@
+{
+  "name": "Traffic Simulator",
+  "description": "A premium web application to simulate traffic with UTM tracking from multiple social media sources.",
+  "requestFramePermissions": []
+}

@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Traffic Simulator
 
-## Getting Started
+Simule tráfego realístico com parâmetros UTM de múltiplas fontes sociais.
 
-First, run the development server:
+## 🚀 Deploy na Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/SEU_USUARIO/traffic-simulator)
+
+### Passos para Deploy:
+
+1. **Conecte seu repositório Git**
+   - Faça push do código para GitHub/GitLab/Bitbucket
+   
+2. **Importe no Vercel**
+   - Acesse [Vercel](https://vercel.com)
+   - Clique em "New Project"
+   - Selecione seu repositório
+   
+3. **Configure (Opcional)**
+   - Framework Preset: Next.js (detectado automaticamente)
+   - Build Command: `npm run build`
+   - Output Directory: `.next`
+   
+4. **Deploy!**
+   - Clique em "Deploy"
+   - Aguarde alguns minutos
+   - Seu app estará disponível em `https://seu-projeto.vercel.app`
+
+## 🛠️ Desenvolvimento Local
 
 ```bash
+# Instale as dependências
+npm install
+
+# Rode o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Acesse http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📦 Build para Produção
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Crie o build de produção
+npm run build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Inicie o servidor de produção
+npm start
+```
 
-## Learn More
+## 🎯 Funcionalidades
 
-To learn more about Next.js, take a look at the following resources:
+- ✅ Simulação de tráfego de 11 fontes sociais
+- ✅ Suporte HTTP Referer headers
+- ✅ Interceptação e rastreamento de redirecionamentos
+- ✅ Parâmetros UTM automáticos
+- ✅ Interface premium com glassmorphism
+- ✅ Logs em tempo real
+- ✅ Automação de cliques com Puppeteer
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🌐 Canais Suportados
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Facebook
+- Instagram
+- Twitter/X
+- LinkedIn
+- TikTok
+- Pinterest
+- YouTube
+- Telegram
+- Threads
+- Google Ads
+- WhatsApp
 
-## Deploy on Vercel
+## 📝 Variáveis de Ambiente
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Nenhuma variável de ambiente é necessária. O app funciona out-of-the-box!
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔧 Stack Tecnológica
+
+- **Next.js 16** - Framework React
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Estilização
+- **Puppeteer** - Automação de navegador
+- **Lucide React** - Ícones
+
+## 📄 Licença
+
+MIT License
